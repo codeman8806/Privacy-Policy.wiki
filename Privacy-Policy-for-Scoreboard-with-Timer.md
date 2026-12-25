@@ -1,100 +1,78 @@
-# Privacy Policy for Scoreboard with Timer
+# Privacy Policy for Scoreboard With Timer
 
-**Last Updated:** October 28 2025
+**Last updated:** December 25, 2026
 
-Thank you for using **Scoreboard with Timer** ("the App"). Your privacy is important to us. This Privacy Policy explains how your information is collected, used, and disclosed when you use our mobile application.
+This policy is also published at **[scoreboardwithtimer.com/privacy](https://scoreboardwithtimer.com/privacy/)**.
 
----
-
-## 1. Information We Do Not Collect Directly
-
-The App is designed to be used without requiring you to submit any personally identifiable information (PII) such as your name, address, or phone number.
-We do not create user accounts or store personal data on our own servers.
+Thank you for using **Scoreboard With Timer** ("the App") on iPhone, iPad and Android. This policy explains what information is collected when you use the App, who collects it, and the choices you have.
 
 ---
 
-## 2. Information Collected by Third-Party Services
+## 1. Information we don't collect
 
-While we do not collect your personal data directly, the App integrates third-party services that are essential for its functionality, such as displaying ads, managing purchases, and providing core features.
-These services may collect data as described in their own privacy policies.
-
-Here is a list of the third-party services used in **Scoreboard with Timer** and why we use them:
-
-### • Google AdMob
-
-* **Purpose:** To display advertisements, which allows us to offer the App for free.
-* **Data Collected:** AdMob may collect device information (such as your device ID), general location data, and ad interaction data to serve personalized ads.
-* **Privacy Policy:** [https://policies.google.com/technologies/ads](https://policies.google.com/technologies/ads)
-
-### • Firebase (Firestore)
-
-* **Purpose:** We use Firebase's Firestore to save and sync scoreboard data.
-* **Data Collected:** Firebase may collect identifiers like mobile ad IDs to provide and improve its services.
-  The scoreboard data you create is stored in Firestore but is **not linked to your personal identity** by us.
-* **Privacy Policy:** [https://firebase.google.com/support/privacy](https://firebase.google.com/support/privacy)
-
-### • RevenueCat (React Native Purchases)
-
-* **Purpose:** To manage in-app purchases and subscriptions securely.
-* **Data Collected:** RevenueCat processes purchase data and may collect user and device identifiers to validate purchases and manage access to premium features.
-* **Privacy Policy:** [https://www.revenuecat.com/privacy](https://www.revenuecat.com/privacy)
-
-### • Expo
-
-* **Purpose:** The App is built using the Expo platform, which provides access to native device features like secure storage and sharing.
-* **Data Collected:** Expo services may collect technical data and device information for diagnostics and to ensure their services function correctly.
-* **Privacy Policy:** [https://expo.dev/privacy](https://expo.dev/privacy)
+You don't need an account to use the App, and we never ask for your name, address, phone number or email. We don't sell personal information.
 
 ---
 
-## 3. How We Use Collected Data
+## 2. Information collected by services the App uses
 
-The data collected by our third-party partners is used to:
+The App relies on a few third-party services to show ads, handle purchases, share live scores and keep the App stable. They may collect information as described below and in their own privacy policies.
 
-* Deliver core app functionalities (e.g., saving scoreboards)
-* Provide and manage in-app purchases
-* Support the app financially by displaying advertisements
-* Analyze and improve the performance and stability of the app
+### Google AdMob (ads)
+Shows ads so the App can stay free. AdMob may collect device identifiers (such as your advertising ID), approximate location, and how you interact with ads. In the European Economic Area, the UK and Switzerland, the App asks for your consent through Google's consent message before ads are personalized. To change your choice later, delete and reinstall the App, and the message appears again.
+[Google's ads privacy policy](https://policies.google.com/technologies/ads)
 
----
+### Google Firebase (live sharing, analytics and crash reports)
+* **Firestore and Anonymous Authentication:** when you share a live scoreboard, the score, team names, timer and other scoreboard details are stored in Firestore so people with the link can watch it update. The App signs in anonymously, without any personal details. Anyone with a live game's link can view that game, so don't put private information in team names.
+* **Analytics and Crashlytics:** collect app usage events, device information and crash reports to help us fix bugs and improve the App. This data isn't linked to your name.
 
-## 4. Your Choices and Data Control
+[Firebase privacy information](https://firebase.google.com/support/privacy)
 
-* **Opting Out of Personalized Ads:**
-  You can limit ad tracking by adjusting your mobile device settings.
-  On Android, go to:
-  `Settings > Google > Ads` and select **"Delete advertising ID."**
+### RevenueCat (purchases)
+Manages in-app purchases and subscriptions and checks that a purchase is valid, using an anonymous app user ID, purchase details and device information. Payments themselves are handled by Apple (App Store) or Google (Google Play); we never see your payment details.
+[RevenueCat privacy policy](https://www.revenuecat.com/privacy)
 
-* **In-App Purchases:**
-  All purchases are handled securely through the **Google Play Store**.
-  You can manage your subscriptions and payment methods in your Google Play account settings.
-
-* **Local Data Storage:**
-  The app may use your device's local storage (expo-secure-store) to save settings or other essential data.
-  This data remains on your device and is **not transmitted** to us.
+### Expo (app platform)
+The App is built with Expo, which may process technical and device information to deliver app updates and keep its services working.
+[Expo privacy policy](https://expo.dev/privacy)
 
 ---
 
-## 5. Children's Privacy
+## 3. Information stored on your device
 
-This app is **not intended for use by children under the age of 13**.
-We do not knowingly collect any personally identifiable information from children.
-If you believe we may have inadvertently collected such information, please contact us so we can take the necessary steps to delete it.
+Saved games, settings and purchase status are stored on your device. This data stays on your device unless you choose to share a live scoreboard or a game summary.
 
 ---
 
-## 6. Changes to This Privacy Policy
+## 4. How the information is used
 
-We may update our Privacy Policy from time to time.
-We will notify you of any changes by posting the new Privacy Policy within the app or on our app store listing.
-You are advised to review this Privacy Policy periodically for any changes.
-
----
-
-## 7. Contact Us
-
-If you have any questions or suggestions about our Privacy Policy, please contact us at:
-**sea.graves@mail.com**
+* To run the App's features, such as live score sharing
+* To provide and restore in-app purchases
+* To show ads that keep the App free
+* To find and fix crashes and improve the App
 
 ---
 
+## 5. Your choices
+
+* **Ad personalization:** on iPhone and iPad, go to Settings › Privacy & Security › Tracking, and Settings › Privacy & Security › Apple Advertising. On Android, go to Settings › Google › Ads (or Settings › Privacy › Ads) and delete your advertising ID. In the EEA, UK and Switzerland you can also reinstall the App to answer the consent message again.
+* **Purchases and subscriptions:** manage them in your Apple ID settings (App Store) or your Google Play account.
+* **Live games and saved data:** stop sharing a live game in the App, or delete the App to remove data stored on your device. To ask us to delete a shared live game, email us with its link.
+
+---
+
+## 6. Children
+
+The App is not directed at children under 13, and we don't knowingly collect personal information from them. If you believe a child has provided personal information through the App, contact us and we will delete it.
+
+---
+
+## 7. Changes to this policy
+
+We may update this policy from time to time. The "Last updated" date at the top shows when it last changed.
+
+---
+
+## 8. Contact us
+
+**Email:** codeman8806@gmail.com
